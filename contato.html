@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a equipe do CodeTrilha para enviar dúvidas, sugestões ou elogios.">
+  <title>CodeTrilha | Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="CodeTrilha, página inicial">&lt;Code<span>Trilha</span>/&gt;</a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-lista">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="linguagens.html">Linguagens</a></li>
+          <li><a href="ferramentas.html">Ferramentas</a></li>
+          <li><a href="carreira.html">Carreira</a></li>
+          <li><a href="estudos.html">Como estudar</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <p class="migalhas"><a href="index.html">Início</a> &rsaquo; Contato</p>
+
+    <header>
+      <h1>Fale com a gente</h1>
+      <p>Tem uma dúvida, sugestão de conteúdo ou quer só dizer oi? Preencha o formulário abaixo. Os campos marcados com asterisco (*) são obrigatórios.</p>
+    </header>
+
+    <section aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Formulário de contato</h2>
+
+      
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Seus dados</legend>
+
+          <div class="campo">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" required autocomplete="name">
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="ajuda-email">
+            <span class="ajuda" id="ajuda-email">Usaremos seu e-mail apenas para responder à sua mensagem.</span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Sua mensagem</legend>
+
+          <div class="campo">
+            <label for="assunto">Assunto *</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione uma opção</option>
+              <option value="duvida">Dúvida</option>
+              <option value="sugestao">Sugestão de conteúdo</option>
+              <option value="elogio">Elogio</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Qual é o seu nível?</legend>
+          <div class="opcao">
+            <input type="radio" id="nivel-iniciante" name="nivel" value="iniciante">
+            <label for="nivel-iniciante">Iniciante</label>
+          </div>
+          <div class="opcao">
+            <input type="radio" id="nivel-intermediario" name="nivel" value="intermediario">
+            <label for="nivel-intermediario">Intermediário</label>
+          </div>
+          <div class="opcao">
+            <input type="radio" id="nivel-avancado" name="nivel" value="avancado">
+            <label for="nivel-avancado">Avançado</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Enviar mensagem</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="titulo-outros">
+      <h2 id="titulo-outros">Outros canais</h2>
+      <address>
+        <p>E-mail: <a href="mailto:contato@codetrilha.example">contato@codetrilha.example</a></p>
+        <p>Repositório do projeto: <a href="https://github.com/">GitHub</a></p>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 CodeTrilha. Projeto acadêmico de HTML e CSS.</p>
+      <nav aria-label="Navegação do rodapé">
+        <ul>
+          <li><a href="linguagens.html">Linguagens</a></li>
+          <li><a href="ferramentas.html">Ferramentas</a></li>
+          <li><a href="carreira.html">Carreira</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
